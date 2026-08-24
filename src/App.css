@@ -1,0 +1,235 @@
+:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.5;
+  color: #e8e6e3;
+  background: #121110;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -20%, #2a2218 0%, transparent 60%),
+    #121110;
+}
+
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.tagline {
+  margin: 0.35rem 0 0;
+  color: #9a9590;
+  font-size: 0.95rem;
+}
+
+.panel {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  background: #1a1816;
+  border: 1px solid #2e2a26;
+  border-radius: 10px;
+}
+
+.panel h2 {
+  margin: 0 0 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #c9c4be;
+}
+
+.panel h3 {
+  margin: 1rem 0 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #8a8580;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.panel-head h2 {
+  margin: 0;
+}
+
+.scene-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.scene-btn {
+  padding: 0.65rem 1rem;
+  background: #252220;
+  border: 1px solid #3a3530;
+  border-radius: 8px;
+  color: #d4cfc9;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.scene-btn:hover {
+  border-color: #5a5248;
+}
+
+.scene-btn.active {
+  background: #3d2f1f;
+  border-color: #c4956a;
+  color: #f0e6dc;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+}
+
+.field span {
+  font-size: 0.8rem;
+  color: #8a8580;
+}
+
+input,
+textarea {
+  padding: 0.6rem 0.75rem;
+  background: #252220;
+  border: 1px solid #3a3530;
+  border-radius: 6px;
+  color: #e8e6e3;
+  font: inherit;
+  resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #c4956a;
+}
+
+button.primary {
+  padding: 0.65rem 1.25rem;
+  background: #c4956a;
+  border: none;
+  border-radius: 8px;
+  color: #121110;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button.primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button.ghost {
+  padding: 0.4rem 0.75rem;
+  background: transparent;
+  border: 1px solid #3a3530;
+  border-radius: 6px;
+  color: #c9c4be;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+button.ghost:hover {
+  border-color: #5a5248;
+}
+
+.error {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  background: #3d1f1f;
+  border: 1px solid #8b4040;
+  border-radius: 8px;
+  color: #f0a8a8;
+  font-size: 0.9rem;
+}
+
+.warn {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  background: #3d3520;
+  border: 1px solid #8b7340;
+  border-radius: 8px;
+  color: #f0d8a8;
+  font-size: 0.9rem;
+}
+
+.trope-panel {
+  border-color: #8b4040;
+  background: #251818;
+}
+
+.trope-hit {
+  margin-bottom: 0.75rem;
+  color: #f0a8a8;
+}
+
+.trope-hit strong {
+  color: #ff8080;
+}
+
+.trope-fix {
+  margin: 0.35rem 0 0;
+  color: #d4a574;
+  font-size: 0.9rem;
+}
+
+.block {
+  margin-top: 0.75rem;
+}
+
+.block p,
+.block ul,
+.block ol {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: #c9c4be;
+}
+
+.shots {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: #c9c4be;
+}
+
+.shots li {
+  margin-bottom: 0.75rem;
+}
+
+.prompt {
+  margin-top: 0.25rem;
+  font-size: 0.85rem;
+  color: #8a8580;
+}
+
+.footer {
+  margin-top: 2.5rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #5a5550;
+}

@@ -1,4 +1,6 @@
-﻿node_modules/
+﻿.cursor/
+.tools/
+node_modules/
 dist/
 .next/
 .vercel/
